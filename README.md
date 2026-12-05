@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/31998372/README.1.md)
+[README .md](https://github.com/user-attachments/files/31998372/README.1.md)
 <div align="center">
 
 <img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2026-FF6600?style=for-the-badge" />
